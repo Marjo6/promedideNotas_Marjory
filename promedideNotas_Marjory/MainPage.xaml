@@ -1,0 +1,56 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="promedideNotas_Marjory.MainPage">
+    <VerticalStackLayout Padding="30" 
+                         Spacing="15" 
+                         VerticalOptions="Center">
+
+        <Label Text="Cálculo de Promedio de Notas"
+               FontSize="26"
+               FontAttributes="Bold"
+               HorizontalOptions="Center"
+               TextColor="#005088" />
+
+        <Label Text="Ingresa las notas del estudiante:" 
+               FontSize="16" 
+               HorizontalOptions="Start" />
+
+        <Entry x:Name="entryNota1"
+               Placeholder="Nota 1"
+               Keyboard="Numeric" />
+
+        <Entry x:Name="entryNota2"
+               Placeholder="Nota 2"
+               Keyboard="Numeric" />
+
+        <Entry x:Name="entryNota3"
+               Placeholder="Nota 3"
+               Keyboard="Numeric" />
+
+        <Button Text="Calcular Promedio"
+                Clicked="Button_Clicked"
+                BackgroundColor="#11CAA0"
+                TextColor="White"
+                CornerRadius="10"
+                Margin="0,10" />
+
+        <Label Text="Resultado Final:" 
+               FontSize="14" 
+               FontAttributes="Italic" />
+
+        <Entry x:Name="entryPromedio"
+               Placeholder="Promedio calculado"
+               IsReadOnly="True"
+               FontSize="18"
+               FontAttributes="Bold" />
+
+        <Label x:Name="labelEstado"
+               Text="Estado: ---"
+               FontSize="20"
+               HorizontalOptions="Center"
+               FontAttributes="Bold" />
+
+    </VerticalStackLayout>
+
+</ContentPage>
